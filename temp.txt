@@ -1,0 +1,31 @@
+<div class="features">
+        <div class="container">
+                <i class="fas fa-star-of-life"></i>
+                            <h3>My First Project</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores.</p>
+                        </div>
+                        <div class="feat">
+                            <i class="fas fa-desktop"></i>
+                            <h3>Flexible across all screens</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia!</p>
+                        </div>
+                        <div class="feat">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <h3>Very Smooth Move </h3>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Non!</p>
+                        </div>
+        </div>
+    </div>
+
+    <main>
+        <h2>Hello There</h2>
+        <p>Welcome to my first portfolio website - where I begin my journey as a Front-End developer</p>
+    </main>
+
+    
+POWER YOUR RIDE.
+ELECTRIFY YOUR CITY.
+Vomva electric bikes are crafted for modem oty life, combining smart electric assistance, long-lasting battery performance and a clean, premium deson to make every ride smooth efficient and sustainable
+Book Tra
+Learn More
+510
